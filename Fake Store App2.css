@@ -1,0 +1,24 @@
+/* Basic resets and custom tweaks */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Custom card image sizing */
+.card-img-top {
+  object-fit: contain;
+  height: 200px;
+}
+
+/* Text truncation for titles */
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
